@@ -1,37 +1,38 @@
-# Hola, soy Esteban Jiménez
+<a href="https://esteban-jimenez.vercel.app">
+  <img src="assets/header.svg" width="100%" alt="Esteban Jiménez. Desarrollo las apps con las que la gente mueve su plata. Full stack y mobile: banca, fintech y billeteras digitales.">
+</a>
 
-Desarrollador full stack y mobile de Paraguay. Desde 2023 trabajo en homebanking,
+Soy desarrollador full stack y mobile de Paraguay. Desde 2023 trabajo en homebanking,
 apps bancarias y billeteras digitales, del backend a la pantalla del teléfono.
 
-## En qué trabajo
+**[Ver mi portfolio](https://esteban-jimenez.vercel.app)**
 
-- **Direct Technologies** (2025 – hoy). Android nativo para las billeteras digitales
-  de Credencial Payments (Montemar, Triunfo, FarmaCloudApp), y en paralelo la
-  Software Factory: la nueva app de Zeta Banco y proyectos corporativos con
-  React Native, Next.js, Laravel y Django REST Framework.
-- **Roshka** (2023 – 2025). Rediseño del homebanking de Banco Atlas con React y
-  TypeScript, y 4 apps en React Native para el Banco de la Nación Argentina.
+## Dónde trabajo
+
+| Empresa | Período | Qué hago |
+| --- | --- | --- |
+| **Direct Technologies** | 2026 – hoy | Android nativo para las billeteras digitales de Credencial Payments: Montemar, Triunfo y FarmaCloudApp. |
+| **Direct Technologies** | 2025 – hoy | Software Factory: la nueva app de Zeta Banco y proyectos corporativos con React Native, Next.js, Laravel y Django REST Framework. |
+| **Roshka** | 2024 – 2025 | 4 apps en React Native para las filiales del Banco de la Nación Argentina. |
+| **Roshka** | 2023 – 2024 | Rediseño del homebanking de Banco Atlas con React y TypeScript. |
 
 El código de estos proyectos es de los clientes y no es público.
 
 ## Apyte, mi proyecto propio
 
-Una plataforma SaaS para negocios de Paraguay: un mismo núcleo de negocio y un
-producto por rubro (MymbApp para veterinarias, ÑemuApp para comercios, KuatiApp
-para contabilidad y TatakuApp para gastronomía). En desarrollo.
+<img src="assets/apyte.svg" width="100%" alt="Apyte, «centro» en guaraní: una plataforma SaaS para negocios de Paraguay. Sobre un mismo núcleo de negocio y una plataforma común hay cuatro productos: MymbApp para veterinarias, ÑemuApp para comercios, KuatiApp para contabilidad y TatakuApp para gastronomía.">
 
 - Multi-tenant, con el aislamiento resuelto en el servidor.
 - Stock y caja con asientos inmutables y reversas auditadas.
 - Facturación electrónica en segundo plano.
-- TypeScript, NestJS, Next.js, PostgreSQL, Prisma, Redis, BullMQ y Playwright.
+- Pruebas automáticas de unidad, de API y de navegador.
 
 ## Stack
 
-- **Mobile:** Android nativo (Kotlin, Java), React Native (Expo)
-- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
-- **Backend:** PHP con Laravel, Python con Django REST Framework, Node.js con NestJS
-- **Datos:** PostgreSQL, SQL Server
+<img src="assets/stack.svg" width="100%" alt="Mobile: Android nativo con Kotlin y Java, React Native con Expo, nociones de iOS con Swift. Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS y Redux. Backend: PHP con Laravel, Python con Django REST Framework, Node.js con NestJS y API REST. Datos y herramientas: PostgreSQL, SQL Server, Prisma, Redis y Git.">
 
 ## Contacto
 
-estebandjs7@gmail.com
+- Portfolio: [esteban-jimenez.vercel.app](https://esteban-jimenez.vercel.app)
+- Correo: estebandjs7@gmail.com
+- CV: [descargar en PDF](https://esteban-jimenez.vercel.app/cv-esteban-jimenez.pdf)
