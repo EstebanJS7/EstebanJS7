@@ -34,6 +34,6 @@ El código de estos proyectos es de los clientes y no es público.
 ## Contacto
 
 - Portfolio: [esteban-jimenez.vercel.app](https://esteban-jimenez.vercel.app)
-- LinkedIn: [esteban-jimenez-servin](https://www.linkedin.com/in/esteban-jimenez-servin-97702028a)
+- LinkedIn: [esteban-jimenez-servin](https://www.linkedin.com/in/esteban-jimenez-servin)
 - Correo: estebandjs7@gmail.com
 - CV: [descargar en PDF](https://esteban-jimenez.vercel.app/cv-esteban-jimenez.pdf)
