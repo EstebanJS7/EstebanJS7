@@ -1,9 +1,10 @@
 <a href="https://esteban-jimenez.vercel.app">
-  <img src="assets/header.svg" width="100%" alt="Esteban Jiménez. Desarrollo las apps con las que la gente mueve su plata. Full stack y mobile: banca, fintech y billeteras digitales.">
+  <img src="assets/header.svg" width="100%" alt="Esteban Jiménez. Desarrollo productos digitales de punta a punta. Full stack y mobile: web, apps nativas y backend.">
 </a>
 
-Soy desarrollador full stack y mobile de Paraguay. Desde 2023 trabajo en homebanking,
-apps bancarias y billeteras digitales, del backend a la pantalla del teléfono.
+Soy desarrollador full stack y mobile de Paraguay. Desarrollo productos digitales de
+punta a punta: web, apps nativas y backend. Trabajé en apps de banca y fintech, y
+construyo mi propia plataforma SaaS.
 
 **[Ver mi portfolio](https://esteban-jimenez.vercel.app)**
 
